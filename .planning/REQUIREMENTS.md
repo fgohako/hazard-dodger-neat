@@ -17,10 +17,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### NEAT Neuroevolution Core
 
-- [ ] **NEAT-01**: NEAT genome starting with minimal topology (sensors wired directly to thrust outputs) with global innovation numbering for structural tracking
-- [ ] **NEAT-02**: Structural and weight mutations (add-node, add-connection, toggle-connection, weight perturbation/reset) so networks grow in complexity over generations
-- [ ] **NEAT-03**: Speciation with compatibility distance, fitness sharing, elitism (champion preservation), stagnation pruning, and innovation-aligned crossover
-- [ ] **NEAT-04**: Live reward and curriculum shaping — tunable fitness weights (survival time, near-miss grazing, center control, anti-corner/movement incentive) applied dynamically to evolution
+- [x] **NEAT-01**: NEAT genome starting with minimal topology (sensors wired directly to thrust outputs) with global innovation numbering for structural tracking
+- [x] **NEAT-02**: Structural and weight mutations (add-node, add-connection, toggle-connection, weight perturbation/reset) so networks grow in complexity over generations
+- [x] **NEAT-03**: Speciation with compatibility distance, fitness sharing, elitism (champion preservation), stagnation pruning, and innovation-aligned crossover
+- [x] **NEAT-04**: Live reward and curriculum shaping — tunable fitness weights (survival time, near-miss grazing, center control, anti-corner/movement incentive) applied dynamically to evolution
 
 ### Training & Turbo Execution
 
@@ -70,10 +70,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | SIM-03 | Phase 1 | Complete |
 | SIM-04 | Phase 1 | Complete |
 | SIM-05 | Phase 1 | Complete |
-| NEAT-01 | Phase 2 | Pending |
-| NEAT-02 | Phase 2 | Pending |
-| NEAT-03 | Phase 2 | Pending |
-| NEAT-04 | Phase 2 | Pending |
+| NEAT-01 | Phase 2 | Complete |
+| NEAT-02 | Phase 2 | Complete |
+| NEAT-03 | Phase 2 | Complete |
+| NEAT-04 | Phase 2 | Complete |
 | TRAIN-01 | Phase 3 | Pending |
 | TRAIN-02 | Phase 3 | Pending |
 | TRAIN-03 | Phase 3 | Pending |
