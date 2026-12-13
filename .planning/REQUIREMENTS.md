@@ -24,9 +24,9 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Training & Turbo Execution
 
-- [ ] **TRAIN-01**: Real-time swarm playback (`1x` / `2x` / `4x`) rendering the active generation smoothly at 60 FPS with highlighted champion and ghosted peers
-- [ ] **TRAIN-02**: Headless Web Worker turbo engine crunching dozens of generations in seconds without UI freeze, with instant drop back to `1x` to watch the new generation
-- [ ] **TRAIN-03**: Training controls for play/pause, single-generation step, turbo skip (`+10` / `+50` gens), reset, and population/mutation tuning
+- [x] **TRAIN-01**: Real-time swarm playback (`1x` / `2x` / `4x`) rendering the active generation smoothly at 60 FPS with highlighted champion and ghosted peers
+- [x] **TRAIN-02**: Headless Web Worker turbo engine crunching dozens of generations in seconds without UI freeze, with instant drop back to `1x` to watch the new generation
+- [x] **TRAIN-03**: Training controls for play/pause, single-generation step, turbo skip (`+10` / `+50` gens), reset, and population/mutation tuning
 
 ### Visualization & Telemetry
 
@@ -74,9 +74,9 @@ Which phases cover which requirements. Updated during roadmap creation.
 | NEAT-02 | Phase 2 | Complete |
 | NEAT-03 | Phase 2 | Complete |
 | NEAT-04 | Phase 2 | Complete |
-| TRAIN-01 | Phase 3 | Pending |
-| TRAIN-02 | Phase 3 | Pending |
-| TRAIN-03 | Phase 3 | Pending |
+| TRAIN-01 | Phase 3 | Complete |
+| TRAIN-02 | Phase 3 | Complete |
+| TRAIN-03 | Phase 3 | Complete |
 | VIS-01 | Phase 4 | Pending |
 | VIS-02 | Phase 4 | Pending |
 | VIS-03 | Phase 4 | Pending |
