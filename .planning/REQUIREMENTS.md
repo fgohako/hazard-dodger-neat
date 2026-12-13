@@ -65,12 +65,30 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
+| SIM-01 | Phase 1 | Pending |
+| SIM-02 | Phase 1 | Pending |
+| SIM-03 | Phase 1 | Pending |
+| SIM-04 | Phase 1 | Pending |
+| SIM-05 | Phase 1 | Pending |
+| NEAT-01 | Phase 2 | Pending |
+| NEAT-02 | Phase 2 | Pending |
+| NEAT-03 | Phase 2 | Pending |
+| NEAT-04 | Phase 2 | Pending |
+| TRAIN-01 | Phase 3 | Pending |
+| TRAIN-02 | Phase 3 | Pending |
+| TRAIN-03 | Phase 3 | Pending |
+| VIS-01 | Phase 4 | Pending |
+| VIS-02 | Phase 4 | Pending |
+| VIS-03 | Phase 4 | Pending |
+| REPLAY-01 | Phase 5 | Pending |
+| REPLAY-02 | Phase 5 | Pending |
+| REPLAY-03 | Phase 5 | Pending |
 
 **Coverage:**
 - v1 requirements: 18 total
-- Mapped to phases: 0
-- Unmapped: 18 ⚠️
+- Mapped to phases: 18
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-12-13*
-*Last updated: 2026-12-13 after initial definition*
+*Last updated: 2026-12-13 after roadmap creation*
