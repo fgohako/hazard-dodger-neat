@@ -9,11 +9,11 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Simulation & Arena
 
-- [ ] **SIM-01**: Deterministic seeded 2D arena with fixed-timestep physics (`1/60s`) so identical seeds and brains reproduce exact runs across live view, turbo mode, and replays
-- [ ] **SIM-02**: Nimble 360° thruster-physics bot with continuous 2D thrust outputs, smooth velocity drag, arena boundary collision, and crisp circular hitbox
-- [ ] **SIM-03**: Egocentric bot perception sensors — directional hazard raycasts (distance and closing velocity), wall proximity, and own velocity vector
-- [ ] **SIM-04**: Escalating Wave Director that ramps difficulty over survival time through bouncing projectiles, telegraphed sweeping laser beams, and bullet-hell spiral/ring patterns
-- [ ] **SIM-05**: Sandbox hazard toggles and intensity sliders allowing the user to enable, disable, or tune each hazard family live
+- [x] **SIM-01**: Deterministic seeded 2D arena with fixed-timestep physics (`1/60s`) so identical seeds and brains reproduce exact runs across live view, turbo mode, and replays
+- [x] **SIM-02**: Nimble 360° thruster-physics bot with continuous 2D thrust outputs, smooth velocity drag, arena boundary collision, and crisp circular hitbox
+- [x] **SIM-03**: Egocentric bot perception sensors — directional hazard raycasts (distance and closing velocity), wall proximity, and own velocity vector
+- [x] **SIM-04**: Escalating Wave Director that ramps difficulty over survival time through bouncing projectiles, telegraphed sweeping laser beams, and bullet-hell spiral/ring patterns
+- [x] **SIM-05**: Sandbox hazard toggles and intensity sliders allowing the user to enable, disable, or tune each hazard family live
 
 ### NEAT Neuroevolution Core
 
@@ -65,11 +65,11 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| SIM-01 | Phase 1 | Pending |
-| SIM-02 | Phase 1 | Pending |
-| SIM-03 | Phase 1 | Pending |
-| SIM-04 | Phase 1 | Pending |
-| SIM-05 | Phase 1 | Pending |
+| SIM-01 | Phase 1 | Complete |
+| SIM-02 | Phase 1 | Complete |
+| SIM-03 | Phase 1 | Complete |
+| SIM-04 | Phase 1 | Complete |
+| SIM-05 | Phase 1 | Complete |
 | NEAT-01 | Phase 2 | Pending |
 | NEAT-02 | Phase 2 | Pending |
 | NEAT-03 | Phase 2 | Pending |

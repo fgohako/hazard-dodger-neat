@@ -12,7 +12,7 @@ Hazard Dodger NEAT is structured in five horizontal layers: starting from a dete
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Deterministic Simulation & Hazard Engine** - Vite + TypeScript scaffold and headless deterministic 2D arena with thruster physics, perception raycasts, escalating wave director, and sandbox toggles
+- [x] **Phase 1: Deterministic Simulation & Hazard Engine** - Vite + TypeScript scaffold and headless deterministic 2D arena with thruster physics, perception raycasts, escalating wave director, and sandbox toggles
 - [ ] **Phase 2: NEAT Neuroevolution Core & Live Reward Shaping** - Minimal-to-complex NEAT genomes, innovation tracking, structural/weight mutations, speciation, and live-tunable reward shaping
 - [ ] **Phase 3: Web Worker Turbo Engine & Training Orchestration** - Real-time swarm playback stepping (`1x`/`2x`/`4x`) paired with non-blocking Web Worker turbo evolution and training lifecycle controls
 - [ ] **Phase 4: Arcade Canvas Renderer, Live Brain Inspector & Telemetry HUD** - Dark neon-arcade 60 FPS Canvas view, live NEAT topology/activation inspector, generation charts, and live shaping controls
@@ -101,7 +101,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Deterministic Simulation & Hazard Engine | 0/TBD | Not started | - |
+| 1. Deterministic Simulation & Hazard Engine | 1/1 | Complete | 2026-12-14 |
 | 2. NEAT Neuroevolution Core & Live Reward Shaping | 0/TBD | Not started | - |
 | 3. Web Worker Turbo Engine & Training Orchestration | 0/TBD | Not started | - |
 | 4. Arcade Canvas Renderer, Live Brain Inspector & Telemetry HUD | 0/TBD | Not started | - |
