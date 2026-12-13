@@ -32,10 +32,11 @@ export function renderBrain(
     return;
   }
 
-  const padX = 56;
-  const padY = 20;
-  const usableW = Math.max(80, cssWidth - padX * 2);
-  const usableH = Math.max(80, cssHeight - padY * 2);
+  const padLeft = 78;
+  const padRight = 68;
+  const padY = 18;
+  const usableW = Math.max(80, cssWidth - padLeft - padRight);
+  const usableH = Math.max(70, cssHeight - padY * 2);
 
   const inputsAndBias = genome.nodes
     .filter((n) => n.kind === 'input' || n.kind === 'bias')
@@ -53,7 +54,7 @@ export function renderBrain(
   for (let i = 0; i < inputsAndBias.length; i++) {
     const t = inputsAndBias.length > 1 ? i / (inputsAndBias.length - 1) : 0.5;
     positions.set(inputsAndBias[i].id, {
-      x: padX,
+      x: padLeft,
       y: padY + t * usableH,
       node: inputsAndBias[i],
     });
@@ -63,7 +64,7 @@ export function renderBrain(
   for (let i = 0; i < outputs.length; i++) {
     const t = outputs.length > 1 ? (i + 1) / (outputs.length + 1) : 0.5;
     positions.set(outputs[i].id, {
-      x: padX + usableW,
+      x: padLeft + usableW,
       y: padY + t * usableH,
       node: outputs[i],
     });
@@ -81,7 +82,7 @@ export function renderBrain(
     }
 
     for (const [key, list] of buckets.entries()) {
-      const lx = padX + (key / 8) * usableW;
+      const lx = padLeft + (key / 8) * usableW;
       for (let i = 0; i < list.length; i++) {
         const ty = (i + 1) / (list.length + 1);
         positions.set(list[i].id, {
