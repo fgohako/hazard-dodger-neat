@@ -30,9 +30,9 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Visualization & Telemetry
 
-- [ ] **VIS-01**: Crisp dark arcade Canvas renderer with thruster trails, bouncing projectiles, telegraphed sweeping laser beams, bullet-hell waves, and toggleable champion sensor rays
-- [ ] **VIS-02**: Live NEAT brain inspector displaying the highlighted champion's nodes, connections, positive/negative weights, and real-time activations as it dodges
-- [ ] **VIS-03**: Telemetry HUD showing generation, species count, alive count, wave tier, and a live chart of best/average fitness and survival time across generations
+- [x] **VIS-01**: Crisp dark arcade Canvas renderer with thruster trails, bouncing projectiles, telegraphed sweeping laser beams, bullet-hell waves, and toggleable champion sensor rays
+- [x] **VIS-02**: Live NEAT brain inspector displaying the highlighted champion's nodes, connections, positive/negative weights, and real-time activations as it dodges
+- [x] **VIS-03**: Telemetry HUD showing generation, species count, alive count, wave tier, and a live chart of best/average fitness and survival time across generations
 
 ### Snapshots, Replays & Export
 
@@ -77,9 +77,9 @@ Which phases cover which requirements. Updated during roadmap creation.
 | TRAIN-01 | Phase 3 | Complete |
 | TRAIN-02 | Phase 3 | Complete |
 | TRAIN-03 | Phase 3 | Complete |
-| VIS-01 | Phase 4 | Pending |
-| VIS-02 | Phase 4 | Pending |
-| VIS-03 | Phase 4 | Pending |
+| VIS-01 | Phase 4 | Complete |
+| VIS-02 | Phase 4 | Complete |
+| VIS-03 | Phase 4 | Complete |
 | REPLAY-01 | Phase 5 | Pending |
 | REPLAY-02 | Phase 5 | Pending |
 | REPLAY-03 | Phase 5 | Pending |
