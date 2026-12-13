@@ -1,10 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { TrainingController } from './engine/trainingController';
+import { ChampionSnapshot } from './engine/types';
 import { renderArena } from './render/arenaRenderer';
 import { renderBrain } from './render/brainRenderer';
 import { prepareHiDpiCanvas } from './render/canvasUtils';
 import { ChartMetricMode, renderTelemetryChart } from './render/chartRenderer';
 import { ControlsPanel, VisualToggles } from './ui/ControlsPanel';
+import { HallOfFamePanel } from './ui/HallOfFamePanel';
+import { SideBySideReplayView } from './ui/SideBySideReplayView';
 import { TopBar, WorkspaceView } from './ui/TopBar';
 
 export function App() {
@@ -13,6 +16,8 @@ export function App() {
   const [activeView, setActiveView] = useState<WorkspaceView>('lab');
   const [railTab, setRailTab] = useState<'teach' | 'evolution' | 'hof'>('teach');
   const [chartMode, setChartMode] = useState<ChartMetricMode>('fitness');
+  const [compareLeftId, setCompareLeftId] = useState<string | null>(null);
+  const [compareRightId, setCompareRightId] = useState<string | null>(null);
   const [visuals, setVisuals] = useState<VisualToggles>({
     showRays: true,
     showGhosts: true,
@@ -183,21 +188,34 @@ export function App() {
               onChangePopulationSize={(sz) => controller.setPopulationSize(sz)}
               onChangeMutationPreset={(pr) => controller.setMutationPreset(pr)}
               hofSlot={
-                <div className="hof-row">
-                  <div className="hof-stats">
-                    Snapshots captured: {viewState.snapshots.length}
-                  </div>
-                </div>
+                <HallOfFamePanel
+                  snapshots={viewState.snapshots}
+                  onCaptureManual={() => controller.captureManualSnapshot()}
+                  onImportSnapshot={(snap: ChampionSnapshot) => controller.addImportedSnapshot(snap)}
+                  onSeedFromSnapshot={(snap: ChampionSnapshot) => {
+                    controller.seedPopulationFromGenome(snap.genome);
+                    setActiveView('lab');
+                  }}
+                  onCompareSnapshot={(snap: ChampionSnapshot) => {
+                    const earliest = viewState.snapshots[0]?.id ?? snap.id;
+                    setCompareLeftId(earliest);
+                    setCompareRightId(snap.id);
+                    setActiveView('replay');
+                  }}
+                />
               }
             />
           </aside>
         </main>
       ) : (
-        <main className="replay-layout">
-          <div className="replay-toolbar">
-            <span>Side-by-Side Replay loads in Phase 5</span>
-          </div>
-        </main>
+        <SideBySideReplayView
+          snapshots={viewState.snapshots}
+          initialLeftId={compareLeftId}
+          initialRightId={compareRightId}
+          hazardConfig={viewState.hazardConfig}
+          visuals={visuals}
+          onCaptureCurrent={() => controller.captureManualSnapshot()}
+        />
       )}
     </div>
   );

@@ -12,28 +12,28 @@ Watching minimal neural networks visibly evolve through live reward shaping and 
 
 ### Validated
 
-(None yet — ship to validate)
+- ✓ Deterministic seeded 2D arena with fixed-timestep physics (`1/60s`) for exact reproducibility across live playback, turbo evolution, and replays — Phase 1
+- ✓ Nimble 360° thruster-physics bot with continuous 2D thrust outputs, smooth velocity drag, arena boundary collision, and crisp circular hitbox — Phase 1
+- ✓ Egocentric bot perception sensors (directional hazard raycasts with distance and closing velocity, wall proximity, own velocity vector) — Phase 1
+- ✓ Escalating Wave Director ramping from bouncing projectiles to telegraphed sweeping laser beams and bullet-hell spiral/ring patterns — Phase 1
+- ✓ Sandbox hazard toggles and intensity sliders allowing live enabling, disabling, and tuning of each hazard family — Phase 1
+- ✓ NEAT genome starting with minimal topology and global innovation numbering for structural tracking — Phase 2
+- ✓ Structural and weight mutations (add-node, add-connection, toggle-connection, weight perturbation/reset) growing brain complexity over time — Phase 2
+- ✓ Speciation with compatibility distance, fitness sharing, elitism, stagnation pruning, and innovation-aligned crossover — Phase 2
+- ✓ Live reward and curriculum shaping with tunable fitness weights (survival time, near-miss grazing, center control, anti-corner/movement incentive) — Phase 2
+- ✓ Real-time swarm playback (`1x` / `2x` / `4x`) at 60 FPS with highlighted champion and ghosted peers — Phase 3
+- ✓ Headless Web Worker turbo engine crunching dozens of generations in seconds without UI freeze, with instant drop back to `1x` — Phase 3
+- ✓ Training controls for play/pause, single-generation step, turbo skip (`+10` / `+50` gens), reset, and population/mutation tuning — Phase 3
+- ✓ Crisp dark arcade Canvas renderer with thruster trails, hazards, and toggleable champion sensor rays — Phase 4
+- ✓ Live NEAT brain inspector showing the champion's nodes, connections, weights, and real-time activations — Phase 4
+- ✓ Telemetry HUD displaying generation, species count, alive count, wave tier, and multi-generation best/average fitness and survival charts — Phase 4
+- ✓ Automatic milestone and manual generation snapshots saved to an in-session Hall of Fame timeline — Phase 5
+- ✓ Side-by-side seeded replay view comparing two saved generations simultaneously on the exact same hazard seed — Phase 5
+- ✓ Champion brain JSON export and import for saving and reloading evolved dodgers — Phase 5
 
 ### Active
 
-- [ ] Deterministic seeded 2D arena with fixed-timestep physics (`1/60s`) for exact reproducibility across live playback, turbo evolution, and replays
-- [ ] Nimble 360° thruster-physics bot with continuous 2D thrust outputs, smooth velocity drag, arena boundary collision, and crisp circular hitbox
-- [ ] Egocentric bot perception sensors (directional hazard raycasts with distance and closing velocity, wall proximity, own velocity vector)
-- [ ] Escalating Wave Director ramping from bouncing projectiles to telegraphed sweeping laser beams and bullet-hell spiral/ring patterns
-- [ ] Sandbox hazard toggles and intensity sliders allowing live enabling, disabling, and tuning of each hazard family
-- [ ] NEAT genome starting with minimal topology and global innovation numbering for structural tracking
-- [ ] Structural and weight mutations (add-node, add-connection, toggle-connection, weight perturbation/reset) growing brain complexity over time
-- [ ] Speciation with compatibility distance, fitness sharing, elitism, stagnation pruning, and innovation-aligned crossover
-- [ ] Live reward and curriculum shaping with tunable fitness weights (survival time, near-miss grazing, center control, anti-corner/movement incentive)
-- [ ] Real-time swarm playback (`1x` / `2x` / `4x`) at 60 FPS with highlighted champion and ghosted peers
-- [ ] Headless Web Worker turbo engine crunching dozens of generations in seconds without UI freeze, with instant drop back to `1x`
-- [ ] Training controls for play/pause, single-generation step, turbo skip (`+10` / `+50` gens), reset, and population/mutation tuning
-- [ ] Crisp dark arcade Canvas renderer with thruster trails, hazards, and toggleable champion sensor rays
-- [ ] Live NEAT brain inspector showing the champion's nodes, connections, weights, and real-time activations
-- [ ] Telemetry HUD displaying generation, species count, alive count, wave tier, and multi-generation best/average fitness and survival charts
-- [ ] Automatic milestone and manual generation snapshots saved to an in-session Hall of Fame timeline
-- [ ] Side-by-side seeded replay view comparing two saved generations (e.g., Gen 1 vs. Gen 100) simultaneously on the exact same hazard seed
-- [ ] Champion brain JSON export and import for saving and reloading evolved dodgers
+(None — v1.0 milestone complete)
 
 ### Out of Scope
 
@@ -59,12 +59,12 @@ Greenfield browser web application built with a TypeScript + Vite + HTML5 Canvas
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| NEAT (evolving topology) | Brains start minimal and visibly grow neurons/connections as hazard waves escalate | — Pending |
-| Browser web app (TS + Canvas + Web Worker) | Instant launch, smooth 60 FPS rendering, zero setup, off-thread turbo evolution | — Pending |
-| 360° thruster physics with drag | Fluid organic weaving and micro-adjustments around tight projectile gaps | — Pending |
-| Escalating wave director + sandbox toggles | Natural progression from simple dodging to bullet-hell plus focused training | — Pending |
-| Live reward & curriculum shaping | Lets user actively teach dodging style (grazing, center control, anti-camping) | — Pending |
-| Horizontal Layers roadmap structure | Build simulation, NEAT core, worker orchestration, visualization, and replay layers cleanly | — Pending |
+| NEAT (evolving topology) | Brains start minimal and visibly grow neurons/connections as hazard waves escalate | ✓ Good |
+| Browser web app (TS + Canvas + Web Worker) | Instant launch, smooth 60 FPS rendering, zero setup, off-thread turbo evolution | ✓ Good |
+| 360° thruster physics with drag | Fluid organic weaving and micro-adjustments around tight projectile gaps | ✓ Good |
+| Escalating wave director + sandbox toggles | Natural progression from simple dodging to bullet-hell plus focused training | ✓ Good |
+| Live reward & curriculum shaping | Lets user actively teach dodging style (grazing, center control, anti-camping) | ✓ Good |
+| Horizontal Layers roadmap structure | Build simulation, NEAT core, worker orchestration, visualization, and replay layers cleanly | ✓ Good |
 
 ## Evolution
 
@@ -84,4 +84,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-12-13 after initialization*
+*Last updated: 2026-12-14 after Phase 5 completion*

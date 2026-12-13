@@ -36,9 +36,9 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Snapshots, Replays & Export
 
-- [ ] **REPLAY-01**: Automatic milestone and manual generation snapshots saved to an in-session Hall of Fame timeline (genome, fitness stats, wave reached, seed)
-- [ ] **REPLAY-02**: Side-by-side seeded replay view letting the user watch two saved generations (e.g., Gen 1 vs. Gen 100) simultaneously on the exact same hazard seed
-- [ ] **REPLAY-03**: Champion brain JSON export and import to save evolved dodgers and reload them for playback or seeding future runs
+- [x] **REPLAY-01**: Automatic milestone and manual generation snapshots saved to an in-session Hall of Fame timeline (genome, fitness stats, wave reached, seed)
+- [x] **REPLAY-02**: Side-by-side seeded replay view letting the user watch two saved generations (e.g., Gen 1 vs. Gen 100) simultaneously on the exact same hazard seed
+- [x] **REPLAY-03**: Champion brain JSON export and import to save evolved dodgers and reload them for playback or seeding future runs
 
 ## v2 Requirements
 
@@ -80,9 +80,9 @@ Which phases cover which requirements. Updated during roadmap creation.
 | VIS-01 | Phase 4 | Complete |
 | VIS-02 | Phase 4 | Complete |
 | VIS-03 | Phase 4 | Complete |
-| REPLAY-01 | Phase 5 | Pending |
-| REPLAY-02 | Phase 5 | Pending |
-| REPLAY-03 | Phase 5 | Pending |
+| REPLAY-01 | Phase 5 | Complete |
+| REPLAY-02 | Phase 5 | Complete |
+| REPLAY-03 | Phase 5 | Complete |
 
 **Coverage:**
 - v1 requirements: 18 total
