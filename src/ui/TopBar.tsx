@@ -1,6 +1,6 @@
 import { LiveVisualSnapshot, PlaybackSpeed, TrainingStatus } from '../engine/types';
 
-export type WorkspaceView = 'lab' | 'replay';
+export type WorkspaceView = 'landing' | 'lab' | 'replay';
 
 interface TopBarProps {
   activeView: WorkspaceView;
@@ -34,8 +34,22 @@ export function TopBar({
   return (
     <header className="topbar">
       <div className="topbar-left">
-        <h1 className="brand-title">Hazard Dodger NEAT</h1>
+        <button
+          type="button"
+          className="brand-title"
+          style={{ background: 'none', border: 'none', padding: 0, cursor: 'pointer', fontFamily: 'inherit' }}
+          onClick={() => onChangeView('landing')}
+        >
+          Hazard Dodger NEAT
+        </button>
         <div className="mode-tabs" role="tablist" aria-label="Workspace mode">
+          <button
+            type="button"
+            className="seg-btn"
+            onClick={() => onChangeView('landing')}
+          >
+            Overview
+          </button>
           <button
             type="button"
             className={`seg-btn ${activeView === 'lab' ? 'active' : ''}`}

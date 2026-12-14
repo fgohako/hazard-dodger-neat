@@ -7,13 +7,35 @@ import { prepareHiDpiCanvas } from './render/canvasUtils';
 import { ChartMetricMode, renderTelemetryChart } from './render/chartRenderer';
 import { ControlsPanel, VisualToggles } from './ui/ControlsPanel';
 import { HallOfFamePanel } from './ui/HallOfFamePanel';
+import { LandingPage } from './ui/LandingPage';
 import { SideBySideReplayView } from './ui/SideBySideReplayView';
 import { TopBar, WorkspaceView } from './ui/TopBar';
+
+function readViewFromHash(): WorkspaceView {
+  const h = window.location.hash;
+  if (h === '#lab') return 'lab';
+  if (h === '#replay') return 'replay';
+  return 'landing';
+}
 
 export function App() {
   const controller = useMemo(() => new TrainingController(202612), []);
   const [viewState, setViewState] = useState(() => controller.getStateView());
-  const [activeView, setActiveView] = useState<WorkspaceView>('lab');
+  const [activeView, setActiveViewState] = useState<WorkspaceView>(() => readViewFromHash());
+
+  const setActiveView = (view: WorkspaceView) => {
+    setActiveViewState(view);
+    const nextHash = view === 'landing' ? '' : `#${view}`;
+    if (window.location.hash !== nextHash) {
+      window.history.replaceState(null, '', nextHash || window.location.pathname + window.location.search);
+    }
+  };
+
+  useEffect(() => {
+    const onHash = () => setActiveViewState(readViewFromHash());
+    window.addEventListener('hashchange', onHash);
+    return () => window.removeEventListener('hashchange', onHash);
+  }, []);
   const [railTab, setRailTab] = useState<'teach' | 'evolution' | 'hof'>('teach');
   const [chartMode, setChartMode] = useState<ChartMetricMode>('fitness');
   const [compareLeftId, setCompareLeftId] = useState<string | null>(null);
@@ -108,6 +130,15 @@ export function App() {
   const champNodes = viewState.live.championGenome?.nodes.length ?? 0;
   const champConns =
     viewState.live.championGenome?.connections.filter((c) => c.enabled).length ?? 0;
+
+  if (activeView === 'landing') {
+    return (
+      <LandingPage
+        onLaunchLab={() => setActiveView('lab')}
+        onOpenReplay={() => setActiveView('replay')}
+      />
+    );
+  }
 
   return (
     <div className="app-shell">
